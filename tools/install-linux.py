@@ -222,6 +222,8 @@ def run(args, package):
                     raise ValueError('Restore requires the same --documents directory used at installation')
                 for record in state['user_settings']:
                     path = safe(Path(state['documents']), USER[record['game']])
+                    if path.exists() and not path.is_file():
+                        raise ValueError(f'Configuration path is not a file: {path}')
                     if path.is_file():
                         data = restore_config(path.read_bytes(), record['changes'])
                         # Do not leave preferences pointing to a translation being removed.

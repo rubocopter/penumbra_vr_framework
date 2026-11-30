@@ -167,6 +167,37 @@ class InstallerTests(unittest.TestCase):
             self.mod.run(args, package)
             self.assertIn(b'English.lang', personal.read_bytes())
 
+    def test_restore_rejects_directory_at_personal_settings_path(self):
+        with tempfile.TemporaryDirectory() as temp:
+            package, game, personal, args = self.fixture(Path(temp))
+            original = self.mod.digest(game / 'redist/Penumbra.exe')
+            with patch.dict(self.mod.BUILDS, {'overture': (original,)}):
+                self.mod.run(args, package)
+            personal.unlink()
+            personal.mkdir()
+            (personal / 'keep.txt').write_text('user data')
+            args.mode = 'restore'
+            for plan in (True, False):
+                args.plan = plan
+                with self.assertRaisesRegex(ValueError, 'Configuration path'):
+                    self.mod.run(args, package)
+                self.assertEqual((game / 'redist/Penumbra.exe').read_bytes(), b'vr executable')
+                self.assertTrue((game / 'redist.before-penumbravr').is_dir())
+                self.assertFalse((game / 'redist.penumbravr-test').exists())
+                self.assertEqual((personal / 'keep.txt').read_text(), 'user data')
+
+    def test_restore_skips_deleted_personal_settings(self):
+        with tempfile.TemporaryDirectory() as temp:
+            package, game, personal, args = self.fixture(Path(temp))
+            original = self.mod.digest(game / 'redist/Penumbra.exe')
+            with patch.dict(self.mod.BUILDS, {'overture': (original,)}):
+                self.mod.run(args, package)
+            personal.unlink()
+            args.mode = 'restore'
+            self.mod.run(args, package)
+            self.assertEqual(self.mod.digest(game / 'redist/Penumbra.exe'), original)
+            self.assertFalse(personal.exists())
+
     def test_black_plague_without_requiem_keeps_original_alut(self):
         with tempfile.TemporaryDirectory() as temp:
             package, game, _, args = self.fixture(Path(temp))
