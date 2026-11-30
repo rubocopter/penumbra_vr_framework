@@ -122,13 +122,19 @@ Still incomplete at the cross-game level:
 - complete reusable UI/subtitle behavior;
 - full Enhanced Visuals parity beyond the transferable eye stage;
 - controller-family hardware validation;
-- final installer user acceptance and release audit.
+- independent clean-PC and current-artifact headset acceptance. The v1.0.0
+  Windows installer has scoped maintainer real-install/removal/game-entry
+  acceptance; stable v1.0.15 has versioned host packaging evidence. See
+  [release status](CLOSURE_STATUS.md).
 
 Some Rework behavior is intentionally product-specific unless future evidence
 proves otherwise, including exact HPL material/light response, model/weapon
 statistics, authored rig/socket data and source-game UI/gameplay mechanics.
 
 ### Release-blocking native boundary corrections
+
+Historical integration record. Current maintenance priorities and capability
+acceptance are owned by the [roadmap](ROADMAP.md) and [ledger](TRILOGY_PARITY_PLAN.md).
 
 Rework `23c890f` generates Index (`knuckles`) bindings from the generic
 Touch-style `/input/joystick` component. Framework inherited that graph in

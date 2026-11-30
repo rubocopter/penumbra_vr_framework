@@ -175,10 +175,20 @@ The helper/forwarder are bundled; the NVIDIA model is not. Model requirements
 and source guidance: https://github.com/lowpoplabs/nr-bridge#prerequisites.
 
 Enable it in **VR Settings → Neural**. All nine controls apply live, are stored
-separately per game and have trigger-operated minus/plus buttons. New profiles
-start with height 896, processing scale 60%, intensity 90%, one pass, Cinematic
-style (2), center 100% and Neural disabled on the periphery. These are the
-experimental Deus Ex-inspired defaults; saved per-game values are preserved.
+separately per game and have trigger-operated minus/plus buttons. Saved per-game values are preserved. Fresh-profile defaults depend on the
+shipped build:
+
+| Profile | Height | Scale | Intensity | Passes | Style |
+| --- | --- | --- | --- | --- | --- |
+| Stable v1.0.15 source (`aaf02a8`) | 896 | 25% | 60% | 1 | 0 |
+| Stable release notes' moderate tuning suggestion | 896 | 50% | 25% | 1 | 0 |
+| Post-release source (`da3a875`, 2026-10-30) | 896 | 60% | 90% | 1 | 2 (Cinematic) |
+
+Center is 100%, outer processing off, and Neural starts disabled in both
+source defaults. The Linux test1 Overture executable matches stable; the
+refreshed BP/RQ probes and companion have different identities. Their exact
+compiled defaults have not been independently established. See
+[Linux artifact provenance](releases/1.0.15-linux-test1.md).
 Neural is disabled by default, approximates rotation motion/constant depth and
 can worsen image quality, stereo consistency, performance or latency. It does
 not change the SteamVR eye recommendation. Game RenderScale requires restart

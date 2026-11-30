@@ -108,13 +108,17 @@ Unknown or modified game builds may be rejected by the installer. Check [support
 
 ## Current release status
 
+Technical state reviewed 2026-11-30.
+
 The current stable and recommended release is **[v1.0.15 — trilogy fixes and experimental Neural](https://github.com/rubocopter/penumbra_vr_framework/releases/tag/v1.0.15)**.
 
 Penumbra VR Framework is in maintenance. Neural is optional, experimental and disabled by default; see the current [release notes](docs/releases/1.0.15.md) and [validation status](docs/CLOSURE_STATUS.md).
 
-Check [supported builds](docs/SUPPORTED_BUILDS.md), [current maintenance gates](docs/ROADMAP.md) and [validation status](docs/CLOSURE_STATUS.md) for current compatibility and known issues.
+The experimental [Linux test1 prerelease record](docs/releases/1.0.15-linux-test1.md) identifies the refreshed November 26 archives and November 30 host checks. Linux runtime and headset validation remain open. Check [supported builds](docs/SUPPORTED_BUILDS.md) and [maintenance gates](docs/ROADMAP.md) for compatibility and known issues.
 
 ## Help and documentation
+
+The [complete documentation index](docs/README.md) groups player guides, technical status, maintainership contracts and historical release evidence.
 
 | Playing and setup | Project and technical |
 | --- | --- |

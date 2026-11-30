@@ -49,21 +49,26 @@ Requires Windows 10/11, SteamVR and a PCVR headset. The Visual C++ runtime is
 bundled. Use the same unified installer to repair or remove the mod; removal
 restores the recorded original files. Keep its original-file backups intact.
 
-The standalone overlay ZIP and `Install-PenumbraVR.bat` commands are developer
-testing workflows. Running `Penumbra_vr.exe` from an extracted overlay is
+The legacy standalone overlay ZIP and `Install-PenumbraVR.bat` commands are developer
+testing workflows. The separate experimental [Proton/Wine overlay](../../docs/OVERTURE_MANUAL_LINUX.md)
+uses its Python helper; Linux gameplay remains unvalidated. Running `Penumbra_vr.exe` from an extracted overlay is
 unsupported because the retail resources and launch context are absent.
 
 The release includes 231 reviewed model/scenery diffuse
 textures. They affect both visual modes and
 the monitor. New entries use bounded resizing and high-quality JPEG; the nine
-previously tested textures are retained unchanged. Run
-`Install-PenumbraVR.bat -SkipTexturePack` to omit them or restore their backed-up
-originals while retaining the mod. The pack is **Penumbra Collection 4x AI
+previously tested textures are retained unchanged. Use the optional texture
+selection in unified Setup. The legacy developer overlay accepts
+`Install-PenumbraVR.bat -SkipTexturePack`. The pack is **Penumbra Collection 4x AI
 upscale**, by **Bret2011** (Nexus uploader **c3pohumancyborgrelations**), crediting
 **Frictional Games** for original assets. Redistribution is permitted with
 creator credit; see [permissions](docs/TEXTURE_CREDITS.md) and [selection](docs/TEXTURES.md).
 
 ## Status
+
+Current Framework stable is v1.0.15. See the [current release status](../../docs/CLOSURE_STATUS.md)
+for pinned evidence and pending acceptance. The following product baseline
+and integration checkpoint are historical.
 
 **v0.1.0 — first stable baseline.** The full game is playable in VR and the main tracking, interaction, collision, comfort, UI, audio, install, and shutdown paths have automated and PS VR2 hardware validation. Stable does not mean hardware-complete or an exhaustively tested campaign: PS VR2 Sense remains the only controller family tested end to end on a physical device, while Index, Touch, Pico, WMR, and Vive use bundled profiles that still need device-specific reports. Hand collision uses one approximate palm volume rather than per-finger rigid bodies, the current hand mesh has limited thumb and ring/middle movement, and the original game state still permits only one active grab. See the [release history](docs/RELEASES.md) for build-specific status.
 

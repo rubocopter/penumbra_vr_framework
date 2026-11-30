@@ -1,7 +1,7 @@
 # Trilogy headset regression checklist
 
-This is the trilogy headset-regression checklist. The current **focused**
-Requiem level04/05 procedure is under
+This is the trilogy headset-regression checklist. Current stable and experimental
+acceptance procedures are below. The **focused** Requiem level04/05 procedure is under
 [Trilogy feedback candidate](#trilogy-feedback-candidate--independent-acceptance);
 the general gates below provide broader historical regression coverage and
 are not a request to repeat them. The active maintenance cases are in
@@ -9,6 +9,39 @@ are not a request to repeat them. The active maintenance cases are in
 `TRILOGY_PARITY_PLAN.md`. Historical session chronology is intentionally
 omitted. Do not repeat a closed reverse-engineering milestone unless new
 evidence contradicts it.
+
+## Current stable v1.0.15 acceptance
+
+Pin Setup, installed executable/probe hashes, game, headset/controller family,
+GPU/driver, SteamVR and relevant settings. Use a separate result for each case:
+
+- Seated reach in all three games: reach low objects repeatedly without
+  chair-height drift or a VR-owned world push; verify normal calibration after pause.
+- Render multiplier in each game: restart after changing scale; check each eye's
+  geometry, stereo and compositor size without live resize distortion.
+- Narrative/UI: read transient messages, radio and native intro/ending text;
+  verify long-page fit, Requiem terminal pointer, GUI Accept and live settings.
+- Requiem: reproduce level04 and level05 separately using the
+  [focused procedure](#trilogy-feedback-candidate--independent-acceptance).
+  Exercise level08 orb acquisition and keypad/cancel, then level09 cable/rope,
+  oil/barrel, connections and moving bridges, and both level10/11 endings.
+  Preserve the locally accepted cable/rope behavior; record remaining outcomes.
+- Independent clean-PC Setup: record selected topology A–F, normal Steam Play,
+  input, save/load, repair and restoration as applicable. See [release status](CLOSURE_STATUS.md#independent-clean-pc-acceptance-still-pending).
+
+## Experimental Linux/Proton acceptance
+
+Use the [refreshed archives](releases/1.0.15-linux-test1-validation.json) and
+follow the matching [Overture](OVERTURE_MANUAL_LINUX.md) or
+[shared-root](BLACK_PLAGUE_REQUIEM_MANUAL_LINUX.md) guide. Record distro, kernel,
+GPU/driver, Proton version, prefix, SteamVR version, HMD/controllers, launch
+options/overrides (if any), archive and installed hashes. Keep Neural disabled
+for the baseline. For each game, record original-game launch, installer plan,
+backup/install result, normal Steam launch, stereo/head tracking, controller
+bindings and interactions, audio, exit and restore. Verify original hashes
+and personal settings after restore. Test Neural separately only with an
+appropriate local model, recording helper status and fallback. An individual
+successful run establishes evidence only for the recorded configuration.
 
 ## v1.0.11 maintenance audit — independent acceptance
 

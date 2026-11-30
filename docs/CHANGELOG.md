@@ -5,6 +5,16 @@ chronology. Intermediate implementation history remains available in Git.
 Product-specific Overture release history is retained under
 `products/overture/docs/RELEASES.md`.
 
+## 1.0.15-linux-test1 — 2026-11-26 — experimental Proton/Wine
+
+- Separate Overture and shared Black Plague/Requiem manual ZIPs with Python
+  install/plan/restore, verified redist backup, optional settings and resources,
+  exact-build checks, and optional local Neural model import.
+- Refreshed assets published the same day; see the [prerelease record](releases/1.0.15-linux-test1.md)
+  for original tag, refresh source reference and 30 November host verification.
+- Linux live runtime and headset testing remain pending. Windows stable remains
+  v1.0.15.
+
 ## 1.0.15 — 2026-10-29 — experimental Neural and trilogy maintenance
 
 - Current stable/latest release; the experimental label applies to optional Neural.

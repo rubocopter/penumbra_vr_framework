@@ -1,6 +1,8 @@
 # Penumbra VR Framework — Agent instructions
 
-Read this file before changing code. Use `docs/ARCHITECTURE.md` and `docs/DESIGN_DECISIONS.md` for ownership/invariants, `docs/TRILOGY_PARITY_PLAN.md` for cross-game capability state, `docs/SUPPORTED_BUILDS.md` for evidence/build status, `docs/REWORK_PORTING_PLAN.md` for the extraction contract, and `docs/ROADMAP.md` for current work order.
+Read this file before changing code. Start with `docs/README.md` for documentation ownership. Use `docs/ARCHITECTURE.md` and `docs/DESIGN_DECISIONS.md` for ownership/invariants, `docs/TRILOGY_PARITY_PLAN.md` for cross-game capability state, `docs/SUPPORTED_BUILDS.md` for evidence/build status, `docs/REWORK_PORTING_PLAN.md` for the extraction contract, and `docs/ROADMAP.md` for current work order.
+
+For optional comparisons with other open-source VR ports and their source locations, see `docs/EXTERNAL_VR_REFERENCES.md`. These are research leads, not proven Penumbra behavior or new roadmap commitments.
 
 ## Core rule
 
@@ -69,7 +71,7 @@ Prefer the smallest change that advances the current validation gate. Do not cre
 
 Extraction is not parity by itself. A Rework capability counts as ported to a target only when that backend consumes the shared behavior (or a documented incompatible native equivalent) and target evidence is recorded in `docs/TRILOGY_PARITY_PLAN.md`.
 
-Do not spend a Black Plague parity milestone on the production installer, speculative Requiem gameplay implementation, broad speed/jump/crouch retuning or stylistic rewrites of proven Rework behavior. Requiem gameplay becomes active after the framework-readiness gate in `docs/TRILOGY_PARITY_PLAN.md` is satisfied; non-invasive exact-build reconnaissance may proceed when it does not displace that work.
+The trilogy has shipped; follow the active maintenance gates in `docs/ROADMAP.md`. Keep work scoped to demonstrated installation, launch, input, progression or restoration failures and explicit experimental work. Preserve accepted native behavior and avoid speculative gameplay implementation, broad speed/jump/crouch retuning or stylistic rewrites of proven Rework behavior. Non-invasive exact-build reconnaissance may proceed when it does not displace active maintenance.
 
 ## Documentation policy
 

@@ -6,6 +6,10 @@ v1.0.0 installer passes deterministic packaging, install/repair/restore and GUI
 fixture checks and has maintainer real-install acceptance. This file owns the
 durable installer contract, not incremental packaging history.
 
+The Windows Setup contract applies to stable v1.0.15. The separate manual
+overlay contract below applies to experimental Proton/Wine; see the
+[Linux release record](releases/1.0.15-linux-test1.md) for exact host evidence.
+
 ## User-facing flow
 
 ```text
@@ -73,6 +77,9 @@ Recommended settings consume the Windows profile; user preferences require an
 explicit Wine Documents directory, never a guessed prefix. Restore conditionally
 reverts applied attributes, preserves later edits, and repairs language selection
 when removing an optional translation. Update/repair uses restore then reinstall.
+In the current helper source, a missing personal configuration file is skipped,
+while a directory or other non-file at that path blocks restore preflight before
+any preference or game-directory changes. Both cases have isolated host tests.
 Neural imports require an explicit Wine-visible redist path and local x64 model.
 Host filesystem tests do not demonstrate Proton, SteamVR or headset operation.
 See [Overture](OVERTURE_MANUAL_LINUX.md) and

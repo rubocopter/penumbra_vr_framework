@@ -36,7 +36,7 @@ including the level07 metal sphere, retain the game's horizontal launch.
 Release Interact for ordinary physical release instead. If tracking is missing
 or the world reference is stale during a turn, Examine releases normally without
 an assisted launch. These maintenance corrections have host tests; the
-[trilogy ledger](TRILOGY_PARITY_PLAN.md#requiem-button-throwing-and-level07-sphere--maintenance-candidate)
+[trilogy ledger](TRILOGY_PARITY_PLAN.md#requiem-button-throwing-and-level07-sphere--v1012-host-evidence)
 records the remaining game/headset checks.
 
 ## Other controllers and custom bindings

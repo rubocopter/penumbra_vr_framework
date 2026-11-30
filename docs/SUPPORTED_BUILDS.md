@@ -35,6 +35,15 @@ release.
 Canonical Black Plague and Requiem binary evidence lives under `manifests/`.
 Transformed-variant entries preserve the canonical semantic build identity.
 
+## Experimental Linux/Proton payload identity
+
+The 2026-11-26 refreshed prerelease uses the same recognized Windows game
+builds and pinned LAA transforms above. The Overture `Penumbra.exe` and
+`Penumbra_vr.exe` match the stable v1.0.15 SHA-256. The Black Plague/Requiem
+probes and x64 Neural companion differ. See the [exact archive and PE catalogue](releases/1.0.15-linux-test1-validation.json)
+and [provenance](releases/1.0.15-linux-test1.md). Host installer validation is
+recorded there; Linux runtime and headset compatibility remain unvalidated.
+
 ## Validation terminology
 
 Use these states consistently:
@@ -51,7 +60,7 @@ new-build headset comfort, Neural quality and clean-PC acceptance remain pending
 The following records are historical and do not promote this new build.
 
 
-Framework **v1.0.13** is a maintenance pre-release adding Requiem level08
+Historical Framework **v1.0.13** was a maintenance pre-release adding Requiem level08
 inventory-pickup and native ScreenGui input corrections. Both changes remain
 host-tested and pending headset validation; level completion is not demonstrated.
 The developer has not tested this candidate in-game or in a VR headset. Exact

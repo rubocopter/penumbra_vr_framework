@@ -1,5 +1,10 @@
 # Troubleshooting and compatibility
 
+For current Framework Windows installation, repair and removal use the
+[unified troubleshooting guide](../../../docs/TROUBLESHOOTING.md). The
+legacy standalone developer commands below apply to the historical Overture
+product overlay. For experimental Proton use the [Linux guide](../../../docs/OVERTURE_MANUAL_LINUX.md).
+
 Most problems are machine-specific in ways the game can now describe by itself. Before anything else, grab the two files it writes:
 
 | File | Where | What it is |
@@ -106,6 +111,9 @@ Search for `[hand-grip]` and include the item name. Bundled HUD objects define a
 Search for `[VR hinge selected]`, `[VR slider selected]`, and `[VR nudge]`. These lines identify the body and joint actually driven, its axis, and the mass/size assist applied. A bare hand intentionally gives heavy or breakable bodies less velocity than small pickups; held interaction should still drive the selected mechanism directly.
 
 ## Installing without Steam (GOG copy or custom location)
+
+Current Framework public support is limited to recognized Steam editions.
+The historical developer command below does not establish GOG compatibility.
 
 The installer auto-detects Steam libraries. For anything else, point it at the folder that contains `redist`:
 

@@ -10,9 +10,10 @@ standalone release and its experiments remain documented in
 
 ## Current state
 
-Overture ships inside the Penumbra VR Framework. The intended trilogy feature
-set is complete; only scoped fixes for reproducible blocking failures remain
-active. The [Framework roadmap](../../../docs/ROADMAP.md) owns current
+Overture ships inside stable Framework v1.0.15. Core trilogy features are in
+maintenance; scoped fixes and independent acceptance remain active. The
+experimental [Proton overlay](../../../docs/OVERTURE_MANUAL_LINUX.md) has
+separate host and pending runtime evidence. The [Framework roadmap](../../../docs/ROADMAP.md) owns current
 maintenance policy, [trilogy parity](../../../docs/TRILOGY_PARITY_PLAN.md)
 owns per-game evidence and
 [supported builds](../../../docs/SUPPORTED_BUILDS.md) owns exact releases.

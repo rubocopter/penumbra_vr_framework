@@ -3,7 +3,8 @@
 This is the capability ledger for proving that Penumbra VR is one framework
 rather than three unrelated ports. Rework `23c890f` is the proven Overture
 behavioral reference. Black Plague is the second-consumer proof and Requiem is
-the active third consumer.
+the shipped third consumer. Reviewed 2026-11-30; the [release status](CLOSURE_STATUS.md)
+tracks current distribution, and the [roadmap](ROADMAP.md) tracks remaining gates.
 
 ## What counts as ported
 
@@ -60,7 +61,7 @@ conditional and have no separately identified evidence in that confirmation.
 | VR settings/config | Shared schema/editor policy plus per-game data | First-level settings, shared extraction and calibration accepted on installed local build | First-level native page, live edits, persistence and calibration accepted on installed local build | Broader device/profile coverage; exact new Setup acceptance separate |
 | Haptics/audio | Shared event, HRTF/reverb and tracked-listener pose policy | Haptics/HRTF/reverb implemented; new head-listener consumer host-tested | New head-listener consumer host-tested through native OpenAL imports | Per-game head-rotation/audio-device validation; map safe BP low-pass boundary |
 | Enhanced visuals/effects | Shared final eye-stage calibration where proven | BP final stage remains disabled; observed special effects now render correctly in headset with native full-eye copy/resize telemetry | Requiem's exact-build full-eye refraction copy removed the portal's large rectangular/striped artifact in headset with Refractions enabled | Coverage of all smoke/material variants and subtle ghosting remains unestablished |
-| Deployment/package ownership | Shared deployment/settings/localization manifests | Existing shared-redist transaction extended for exact Requiem probe/localization; direct fixture host-tested | Runtime backend has headset evidence; shared deployment transaction host-tested only | v1.0.0 package/selector/GUI host-tested with maintainer real-install, uninstall and game-entry acceptance; independent clean-PC breadth remains open |
+| Deployment/package ownership | Shared deployment/settings/localization manifests | Existing shared-redist transaction extended for exact Requiem probe/localization; direct fixture host-tested | Runtime backend has scoped headset evidence; Requiem participates in maintainer v1.0.0 installation/game-entry acceptance | v1.0.0 package/selector/GUI host-tested with maintainer real-install, uninstall and game-entry acceptance; independent clean-PC breadth remains open |
 
 Overture's post-v1.0 physical-interaction correction has maintainer headset
 acceptance on the exact 1.0.1 installer: the maintainer played beyond the initial
@@ -507,7 +508,7 @@ acceptance. It identifies the following reusable routes and remaining gates:
 
 | Area | Existing route / finding | Live acceptance still required |
 | --- | --- | --- |
-| Level09 `rope01`, barrel/oil explosion | Acquisition implemented. **2026-10-29 maintainer retest failed:** rope beside burning oil oscillates and cannot be brought to the oil for ignition. | Reproduce/fix authored anchored-chain stability, then oil contact, attachment, ignition and native explosion callbacks. |
+| Level09 `rope01`, barrel/oil explosion | Initial 2026-10-29 retest found rope oscillation and insufficient reach; subsequent same-day maintainer acceptance covers corrected rope stability/reach. | Oil contact, attachment, ignition and native explosion callbacks remain pending. |
 | Level09 fuse, six circuit cards, nitro barrel | Single-body Grab and native StickArea alignment/attachment. | Detach, relocate, reattach, script locking and save/reload. |
 | Level09 doors, lever, drawers, Push junk and grilles | Existing native hinge/slider/Push/rigid Grab; preserve COM and sticky-endpoint corrections. Static callback buttons and script-controlled fire door retain native ownership. | Authored activation, `junk3` unlocking its door, low vent traversal. |
 | Level09 lanterns and padlock | Existing loose-prop/native break and damage lifecycle; the lock is Static rather than a missing Grab target. | Real impact break, gate unlock and oil ignition. |
@@ -1219,8 +1220,10 @@ acquisition remains limited to the proven Rework/BP inventory-item policy and
 must not be enabled in Requiem until its exact body-list, bounds and item-subtype
 boundaries are demonstrated.
 
-Requiem is **not supported**. See `ROADMAP.md` for the current work order and
-`SUPPORTED_BUILDS.md` for build identity and validation terms.
+Requiem ships in stable Framework v1.0.15 for the recognized Steam build.
+Its representative headset evidence is scoped; broader authored progression,
+current-artifact headset acceptance and other-controller coverage remain open.
+See [roadmap](ROADMAP.md) and [supported builds](SUPPORTED_BUILDS.md).
 
 ## Requiem implementation contract
 

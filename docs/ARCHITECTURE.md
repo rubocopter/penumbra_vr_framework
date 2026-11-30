@@ -396,8 +396,8 @@ retains original stereo. See `tools/neural_post/README.md`.
 
 ## Deployment direction
 
-The final product should expose one safe installer while retaining the different
-integration models. Installer responsibilities are:
+The shipped Windows product exposes one unified installer while retaining the
+different integration models. Installer responsibilities are:
 
 1. discover Steam/manual installations;
 2. fingerprint exact builds and fail closed on unknown hashes;
@@ -410,6 +410,14 @@ integration models. Installer responsibilities are:
 `assets/deployment/manifest.json` is the payload ownership contract and
 `assets/settings/recommended.json` is the optional recommended-profile input.
 User calibration must not be silently overwritten.
+
+The experimental Linux/Proton distribution uses separate manual archives and a
+Python transaction helper. It applies the Windows payloads to licensed Windows
+game files in Steam/Proton, with whole-redist backup/restore and explicit Wine
+Documents settings ownership. Its receipts are independent from Windows Setup.
+See [Linux release provenance](releases/1.0.15-linux-test1.md) and
+[installer design](INSTALLER_DESIGN.md). Runtime compatibility remains an
+independent acceptance gate.
 
 ## Implementation and evidence ownership
 

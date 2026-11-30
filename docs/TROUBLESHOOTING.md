@@ -1,6 +1,6 @@
 # Troubleshooting
 
-This guide covers the public **Penumbra VR Framework v1.0.13** maintenance candidate installer and current maintenance documentation. Installation steps live in the root [README](../README.md#install); recognized builds in [SUPPORTED_BUILDS.md](SUPPORTED_BUILDS.md).
+This guide covers the public **Penumbra VR Framework v1.0.15** stable Windows installer and current maintenance documentation. Installation steps live in the root [README](../README.md#install); recognized builds in [SUPPORTED_BUILDS.md](SUPPORTED_BUILDS.md).
 
 The installer shows **Preparing installation / Preparando la
 instalación** while files are extracted and verified, then an animated waiting
@@ -39,23 +39,23 @@ turning. If the resting viewpoint is low when playing seated, select Seated
 play mode and check personal calibration. This update does not establish the
 cause of the reported low resting height or change native crouch/collision rules.
 
-For performance, begin with [recommended configuration](VR_CONFIGURATION.md) and reduce render scale where configurable. Current Black Plague/Requiem recommendations keep PostEffects/Refractions enabled; disabling them is not a general workaround for the corrected effects path.
+For performance, begin with [recommended configuration](VR_CONFIGURATION.md) and reduce the game render scale and restart the game to apply it. Current Black Plague/Requiem recommendations keep PostEffects/Refractions enabled; disabling them is not a general workaround for the corrected effects path.
 
 Requiem's intermittent startup crash remains unresolved. If it occurs, capture the affected build identity and available logs/dump. A successful retry does not establish that the defect is fixed.
 
 Requiem has further **unresolved progression reports**: crouching in level04
 sewer water can prevent returning to the surface; level05 generator, hatch
 and door buttons can be hard to activate, and filing cabinets can resist
-opening. v1.0.12 includes host-tested hinge, button-selection and throwing
-corrections and retains the v1.0.11 slider correction. The developer has not
-tested this version in-game or in a VR headset; the water cause remains open. Record the
+opening. Stable v1.0.15 retains the host-tested hinge, button-selection, throwing
+and slider corrections. Their focused headset acceptance remains pending;
+the water cause remains open. Record the
 level/objective, steps, version and build hash. See the
 [focused maintenance gates](ROADMAP.md#current-maintenance-gates).
 
 ## Repair, recovery and removal
 
-Close the affected games before every installer operation. For v1.0.13, use
-**PenumbraVR-Setup-1.0.13.exe**. For older installations, use the matching
+Close the affected games before every installer operation. For v1.0.15, use
+**PenumbraVR-Setup-1.0.15.exe**. For older installations, use the matching
 versioned installer or a documented supported update path.
 
 Use the **Maintenance / Mantenimiento** tab for installed roots:
@@ -74,6 +74,16 @@ Maintainers can invoke the packaged selector from a source checkout when explici
 ```
 
 Use `-Game BlackPlague` or `-Game Requiem` with that game's folder/executable for the shared root. Recovery works even if the executable is missing. Complete recovery before another install, repair or removal. The [installer contract](INSTALLER_DESIGN.md) describes verified backups and conflict handling.
+
+## Experimental Linux/Proton recovery
+
+Use the overlay's own restore command before Steam file verification, update
+or repair. Keep its verified `redist.before-penumbravr` backup and inspect the
+retained test tree before removing it. Follow the [Overture guide](OVERTURE_MANUAL_LINUX.md)
+or [Black Plague/Requiem guide](BLACK_PLAGUE_REQUIEM_MANUAL_LINUX.md). Windows
+Setup receipts do not manage these overlays. Report the exact ZIP hash,
+Proton/Wine version, prefix, GPU/driver and SteamVR version alongside the game
+logs. No launch or DLL-override recipe has been live-validated on Linux.
 
 ## Logs and build information
 

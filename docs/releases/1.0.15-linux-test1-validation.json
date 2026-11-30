@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "version": "1.0.15-linux-test1",
+  "validatedOn": "2026-11-30",
+  "releaseChannel": "experimental-prerelease",
+  "publishedAt": "2026-11-26T10:30:57Z",
+  "releaseUrl": "https://github.com/rubocopter/penumbra_vr_framework/releases/tag/v1.0.15-linux-test1",
+  "originalTagCommit": "47fc0515c15940fe690e314c88eb333b5bed914c",
+  "refreshSourceReference": "c2d17074ba6da978f9040e343906a2024a47c04f",
+  "sourceScope": "Refresh source reference declared in release body; does not establish a clean rebuild of every embedded PE. Overture executables match stable v1.0.15; binary probes and companion differ.",
+  "artifacts": [
+    {
+      "name": "PenumbraVR-BlackPlague-Requiem-Manual-1.0.15-linux-test1.zip",
+      "bytes": 4144404,
+      "sha256": "41846236a89720890f1f4c3f951b411a3818fe7c79316d0bc14cf9ba15f10bfc"
+    },
+    {
+      "name": "PenumbraVR-Overture-Manual-1.0.15-linux-test1.zip",
+      "bytes": 71032688,
+      "sha256": "3911b2f553da7be8d580d5ec09e85196137d99a30e19c434d545b58d17a50c61"
+    },
+    {
+      "name": "SHA256SUMS.txt",
+      "bytes": 243,
+      "sha256": "afabeb16ff4f063ef0cef99f5c1281c40ba6ebfc12bed1b6c8c9e2623ecc29d6"
+    }
+  ],
+  "pe": [
+    {
+      "archive": "PenumbraVR-BlackPlague-Requiem-Manual-1.0.15-linux-test1.zip",
+      "file": "optional/neural/nvngx.dll_nr_bridge.dll",
+      "bytes": 104960,
+      "sha256": "42c54ed771c96a08213a92fa0c6ac925e9d7430797b30c8cf9cfeb251675d43f"
+    },
+    {
+      "archive": "PenumbraVR-BlackPlague-Requiem-Manual-1.0.15-linux-test1.zip",
+      "file": "optional/neural/PenumbraNeuralHost.exe",
+      "bytes": 313856,
+      "sha256": "f7ca8adccfe6530e9f825d2df89ab29d539f105a039a8022114215ed17ef498b"
+    },
+    {
+      "archive": "PenumbraVR-BlackPlague-Requiem-Manual-1.0.15-linux-test1.zip",
+      "file": "redist/alut.dll",
+      "bytes": 148480,
+      "sha256": "34bbc2d7c59adb0a4cb02ce61bd37c11004af7c74cf3d44ed228d8525dc76046"
+    },
+    {
+      "archive": "PenumbraVR-BlackPlague-Requiem-Manual-1.0.15-linux-test1.zip",
+      "file": "redist/OpenAL32.dll",
+      "bytes": 103936,
+      "sha256": "d35422f70724e563d691f1546a2fcfcb453eae7625a1d40bc63a758b1b6b9903"
+    },
+    {
+      "archive": "PenumbraVR-BlackPlague-Requiem-Manual-1.0.15-linux-test1.zip",
+      "file": "redist/openvr_api.dll",
+      "bytes": 631960,
+      "sha256": "ab696e4f218a95b3e396bc310f9fe6485df48c99c0969762083212b1e1f025a6"
+    },
+    {
+      "archive": "PenumbraVR-BlackPlague-Requiem-Manual-1.0.15-linux-test1.zip",
+      "file": "redist/PenumbraVR_OpenALSoft.dll",
+      "bytes": 4071950,
+      "sha256": "606cf8b4c22c7ae00813585279ac045115907bc66d1483eb26355907021ea4b0"
+    },
+    {
+      "archive": "PenumbraVR-BlackPlague-Requiem-Manual-1.0.15-linux-test1.zip",
+      "file": "redist/PenumbraVR.BlackPlague.Probe.dll",
+      "bytes": 1385472,
+      "sha256": "b5c3cdd89e90c0af085eb0e8a7b3778649be0c02b5fa25b29555ec0f85ddcec3"
+    },
+    {
+      "archive": "PenumbraVR-BlackPlague-Requiem-Manual-1.0.15-linux-test1.zip",
+      "file": "redist/PenumbraVR.Requiem.Probe.dll",
+      "bytes": 1127936,
+      "sha256": "6409facbe0f4d46bccd512c91f1eb6354c678e8e7c02d7df2533e7b29b18eab3"
+    },
+    {
+      "archive": "PenumbraVR-Overture-Manual-1.0.15-linux-test1.zip",
+      "file": "optional/neural/nvngx.dll_nr_bridge.dll",
+      "bytes": 104960,
+      "sha256": "42c54ed771c96a08213a92fa0c6ac925e9d7430797b30c8cf9cfeb251675d43f"
+    },
+    {
+      "archive": "PenumbraVR-Overture-Manual-1.0.15-linux-test1.zip",
+      "file": "optional/neural/PenumbraNeuralHost.exe",
+      "bytes": 313856,
+      "sha256": "f7ca8adccfe6530e9f825d2df89ab29d539f105a039a8022114215ed17ef498b"
+    },
+    {
+      "archive": "PenumbraVR-Overture-Manual-1.0.15-linux-test1.zip",
+      "file": "redist/msvcp140.dll",
+      "bytes": 447616,
+      "sha256": "97e71a3c697fb1ab3af777db39009e4602525e8c3aff0837ecc7031cba188165"
+    },
+    {
+      "archive": "PenumbraVR-Overture-Manual-1.0.15-linux-test1.zip",
+      "file": "redist/OpenAL32.dll",
+      "bytes": 4071950,
+      "sha256": "606cf8b4c22c7ae00813585279ac045115907bc66d1483eb26355907021ea4b0"
+    },
+    {
+      "archive": "PenumbraVR-Overture-Manual-1.0.15-linux-test1.zip",
+      "file": "redist/openvr_api.dll",
+      "bytes": 631960,
+      "sha256": "ab696e4f218a95b3e396bc310f9fe6485df48c99c0969762083212b1e1f025a6"
+    },
+    {
+      "archive": "PenumbraVR-Overture-Manual-1.0.15-linux-test1.zip",
+      "file": "redist/Penumbra_vr.exe",
+      "bytes": 3356160,
+      "sha256": "7de519e502eae2ed68c1b214ab32ffeae32b85e53447d8ddcdd063b28e0dd120"
+    },
+    {
+      "archive": "PenumbraVR-Overture-Manual-1.0.15-linux-test1.zip",
+      "file": "redist/Penumbra.exe",
+      "bytes": 3356160,
+      "sha256": "7de519e502eae2ed68c1b214ab32ffeae32b85e53447d8ddcdd063b28e0dd120"
+    },
+    {
+      "archive": "PenumbraVR-Overture-Manual-1.0.15-linux-test1.zip",
+      "file": "redist/vcruntime140.dll",
+      "bytes": 91216,
+      "sha256": "a9d7732a3c3de09f0601a7fa2555093dcb49f08e2fc62a86091461f0f38393ed"
+    }
+  ],
+  "validation": {
+    "linuxInstallerHostTests": {
+      "total": 21,
+      "passed": 20,
+      "skipped": 1,
+      "skipReason": "Windows symlink privilege"
+    },
+    "overtureArchiveFixture": "passed",
+    "blackPlagueRequiemArchiveFixture": "passed",
+    "hostedBranchCI": "no runs found",
+    "linuxLive": "pending",
+    "headset": "pending"
+  }
+}

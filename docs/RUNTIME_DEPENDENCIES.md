@@ -1,13 +1,16 @@
 # Release dependency audit
 
-This owns the deployment dependency inventory for the public v1.0.0 release.
+This owns the deployment dependency inventory, starting with the public v1.0.0
+audit and retaining subsequent additions. Stable v1.0.15 adds the optional x64
+Neural helper/forwarder described below. The experimental Proton package has
+separate [artifact and runtime evidence](releases/1.0.15-linux-test1.md).
 Remaining validation limits are in [CLOSURE_STATUS.md](CLOSURE_STATUS.md);
 provenance remains in
 [THIRD_PARTY.md](THIRD_PARTY.md).
 
 ## Architecture and evidence
 
-The audit inspected Release PE imports/headers with MSVC `dumpbin`, package and
+The initial v1.0.0 audit inspected Release PE imports/headers with MSVC `dumpbin`, package and
 deployment scripts, dynamic loads and vendored inputs. All inspected game
 executables, Framework DLLs, OpenVR loaders and the LAA tool are **x86**.
 An x64 runtime DLL cannot satisfy an x86 game import.

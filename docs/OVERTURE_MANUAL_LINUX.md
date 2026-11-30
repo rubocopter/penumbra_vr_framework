@@ -1,9 +1,17 @@
 # Penumbra VR Framework — Overture on Linux (experimental)
 
 This package runs the **Windows x86** VR product under Steam Proton/Wine. It
-includes the same VR executable, runtime libraries, OpenVR controller bindings,
-shaders, models and optional resources as Windows. It contains no retail game.
+includes the stable v1.0.15 VR executable, runtime libraries, OpenVR controller
+bindings, shaders, models and optional resources. The refreshed optional Neural
+companion has a different binary identity from stable Windows. It contains no retail game.
 Linux launch, SteamVR, audio, controllers and headset gameplay remain unvalidated.
+
+Use the refreshed 2026-11-26 ZIP and verify its outer SHA-256 against the
+[published artifact record](releases/1.0.15-linux-test1-validation.json) before
+extracting; then verify the internal checksums below. Earlier copies may differ.
+See [release provenance](releases/1.0.15-linux-test1.md) and the
+[documentation index](README.md). No specific Proton version or DLL override
+has been validated.
 
 ## Install
 

@@ -1,7 +1,7 @@
 # Release source and notices
 
-Framework v1.0.0 is the first public Framework release. Its acceptance record
-and remaining validation limits are documented in
+Framework v1.0.0 was the first public Framework release. Current stable
+v1.0.15 and experimental Proton distribution evidence are documented in
 [CLOSURE_STATUS.md](CLOSURE_STATUS.md).
 
 The versioned release builder supplies `PenumbraVR-Source-1.0.15.zip` alongside
@@ -39,6 +39,15 @@ terms. The historical mixed dependency bundle is retained in the source tree
 as build/provenance input; it does not establish blanket relicensing rights.
 Review `THIRD_PARTY.md` and the recorded provenance before any future
 redistribution update.
+
+## Experimental Linux/Proton distribution
+
+The manual overlays use Windows payloads, optional resources and notices. No
+retail game or NVIDIA model bytes are included. The refresh source reference
+and per-archive PE hashes are recorded in the [Linux prerelease record](releases/1.0.15-linux-test1.md).
+The original prerelease tag and refreshed asset source reference differ. The
+stable Windows Source ZIP is pinned to its own clean build commit and must
+retain that provenance; it does not identify every refreshed Linux binary.
 
 ## Building the versioned release
 

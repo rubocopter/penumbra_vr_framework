@@ -12,12 +12,22 @@ input, saving/loading or progression, or destructive repair/uninstall.
 Investigate a known but unattributed crash only with new evidence that
 distinguishes its cause. Do not launch games as a routine step.
 
+## Experimental Linux compatibility
+
+The published [Linux test1 overlay](releases/1.0.15-linux-test1.md) has host
+install/restore evidence. Its next acceptance gate is a report from each
+installed game under Proton/Wine with pinned archive and installed hashes,
+Linux/GPU/driver/Proton/SteamVR versions, launch, stereo, input, audio and
+restore results. Optional Neural requires its own separate runtime report.
+No Proton version or override is endorsed without live evidence. See the
+[checklist](VR_HEADSET_TEST_CHECKLIST.md#experimental-linuxproton-acceptance).
+
 ## Current maintenance gates
 
 These are **reported failures or pending acceptance**, not promises of new
 functionality or proof of complete headset validation of the current release.
 
-| Report | Current evidence (2026-10-29) | Condition for closing |
+| Report | Current evidence (reviewed 2026-11-30) | Condition for closing |
 | --- | --- | --- |
 | Requiem level04 sewer: crouching underwater traps player on bottom | **Unresolved.** v1.0.11 logs physical capsule height; water/crouch cause not proven. | Actual stand/jump recovery at orb and battery with cause evidence. |
 | Requiem level05 generator, hatch and door buttons | **v1.0.12, host-tested** adds the omitted Rework head-to-hand native area query and consistent-origin short-ray arbitration to v1.0.11 selection. | Repeated activations on reported level, with obstructions, in a pinned headset build. |
@@ -25,7 +35,7 @@ functionality or proof of complete headset validation of the current release.
 | Requiem filing cabinets | **v1.0.11, host-tested** suspends native sticky slider endpoints during owned VR Move and restores them on release. | Open/close/regrab at both endpoints without breaking scripts, native constraints or release. |
 | Requiem level03 bottle throw and Examine/ladder cues | Published in v1.0.10 with host regressions. | Observed puzzle completion and cue/aiming usability; further code changes are not implied. |
 | Requiem level07 cogwheel sphere / B aiming | **Scoped positive Caelus feedback, 2026-10-27:** sphere throwing now works perfectly; no installed hash supplied. | Preserve working launch; no separate evidence establishing the cause of physical lip stoppage. |
-| Requiem level08 Steam: orb beyond shack hatch and unusable keypad | **v1.0.13 candidate, host-tested:** bounded native Normal Item pickup with dual visibility; ScreenGui active context and native cGui controller pointer, release/cancel ownership. | Collect `key0801` through the original puzzle route; operate/cancel keypad and return to gameplay without pausing. |
+| Requiem level08 Steam: orb beyond shack hatch and unusable keypad | **Introduced in v1.0.13, retained in stable v1.0.15; host-tested:** bounded native Normal Item pickup with dual visibility; ScreenGui active context and native cGui controller pointer, release/cancel ownership. | Collect `key0801` through the original puzzle route; operate/cancel keypad and return to gameplay without pausing. |
 | Requiem level09 cable and rope | **2026-10-29:** power cable and corrected rope stability/reach have scoped maintainer acceptance. Anchored topology and release remain covered by real-Newton tests. | Actual oil ignition and remaining progression; preserve working cable/rope. |
 | Seated reach and render multiplier consistency | **2026-10-29:** seated height baseline ratchet reproduced in all three consumers and corrected in shared policy. Requiem live render resizing rejected by headset feedback; multiplier now restart-applied like Overture/BP. | Headset seated reach without world push; startup multipliers without distortion. |
 | Trilogy narrative text and Requiem computer parity | **v1.0.15, host-tested:** centered/enlarged transient messages, narration and native intro/ending text in their mapped consumers; long ending pages fit the HUD. Requiem retains the configurable HUD geometry, terminal pointer and subtitle/UI scale/distance controls carried from 1.0.14. | Pinned headset readability across all three games, terminal reach, focused GUI cursor/Accept and live setting edits. |
