@@ -7,6 +7,15 @@ on:
   workflow_dispatch:
 
 jobs:
+  linux-installer:
+    name: Linux overlay installer fixtures
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Test installation and restore in isolated roots
+        run: python3 -m unittest discover -s tests/deployment -p test_linux_installer.py -v
+
   neural-companion:
     name: Experimental Neural x64 companion (no model)
     runs-on: windows-2022

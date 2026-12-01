@@ -4,6 +4,7 @@
 *.cmd text eol=crlf
 *.ps1 text eol=crlf
 tools/install-black-plague-requiem-linux.sh text eol=lf
+tools/neural_post/vendor/nr-bridge/LICENSE text eol=lf
 *.sln text eol=crlf
 
 *.cpp text eol=lf
