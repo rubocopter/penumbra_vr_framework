@@ -8,7 +8,7 @@ durable installer contract, not incremental packaging history.
 
 The Windows Setup contract applies to stable v1.0.15. The separate manual
 overlay contract below applies to experimental Proton/Wine; see the
-[Linux release record](releases/1.0.15-linux-test1.md) for exact host evidence.
+[Linux release record](releases/1.0.15-linux-test2.md) for exact host evidence.
 
 ## User-facing flow
 

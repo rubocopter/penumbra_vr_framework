@@ -37,12 +37,12 @@ Transformed-variant entries preserve the canonical semantic build identity.
 
 ## Experimental Linux/Proton payload identity
 
-The 2026-11-26 refreshed prerelease uses the same recognized Windows game
+The Linux test2 archives use the same recognized Windows game
 builds and pinned LAA transforms above. The Overture `Penumbra.exe` and
 `Penumbra_vr.exe` match the stable v1.0.15 SHA-256. The Black Plague/Requiem
-probes and x64 Neural companion differ. See the [exact archive and PE catalogue](releases/1.0.15-linux-test1-validation.json)
-and [provenance](releases/1.0.15-linux-test1.md). Host installer validation is
-recorded there; Linux runtime and headset compatibility remain unvalidated.
+probes and x64 Neural companion differ. The [test1 binary catalogue](releases/1.0.15-linux-test1-validation.json)
+still applies to test2. See [test2 provenance and host checks](releases/1.0.15-linux-test2.md).
+Linux runtime and headset compatibility remain unvalidated.
 
 ## Validation terminology
 

@@ -14,8 +14,8 @@ distinguishes its cause. Do not launch games as a routine step.
 
 ## Experimental Linux compatibility
 
-The published [Linux test1 overlay](releases/1.0.15-linux-test1.md) has host
-install/restore evidence. Its next acceptance gate is a report from each
+The [Linux test2 overlays](releases/1.0.15-linux-test2.md) on the v1.0.15
+release page have host install/restore evidence. Its next acceptance gate is a report from each
 installed game under Proton/Wine with pinned archive and installed hashes,
 Linux/GPU/driver/Proton/SteamVR versions, launch, stereo, input, audio and
 restore results. Optional Neural requires its own separate runtime report.

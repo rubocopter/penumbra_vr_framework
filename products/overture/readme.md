@@ -50,8 +50,9 @@ bundled. Use the same unified installer to repair or remove the mod; removal
 restores the recorded original files. Keep its original-file backups intact.
 
 The legacy standalone overlay ZIP and `Install-PenumbraVR.bat` commands are developer
-testing workflows. The separate experimental [Proton/Wine overlay](../../docs/OVERTURE_MANUAL_LINUX.md)
-uses its Python helper; Linux gameplay remains unvalidated. Running `Penumbra_vr.exe` from an extracted overlay is
+testing workflows. The experimental [Proton/Wine overlay](../../docs/OVERTURE_MANUAL_LINUX.md) is
+listed alongside Windows Setup on the same release page and uses its Python
+helper. Linux gameplay remains unvalidated. Running `Penumbra_vr.exe` from an extracted overlay is
 unsupported because the retail resources and launch context are absent.
 
 The release includes 231 reviewed model/scenery diffuse

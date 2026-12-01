@@ -6,11 +6,12 @@ bindings, shaders, models and optional resources. The refreshed optional Neural
 companion has a different binary identity from stable Windows. It contains no retail game.
 Linux launch, SteamVR, audio, controllers and headset gameplay remain unvalidated.
 
-Use the refreshed 2026-11-26 ZIP and verify its outer SHA-256 against the
-[published artifact record](releases/1.0.15-linux-test1-validation.json) before
-extracting; then verify the internal checksums below. Earlier copies may differ.
-See [release provenance](releases/1.0.15-linux-test1.md) and the
-[documentation index](README.md). No specific Proton version or DLL override
+Download the `linux-test2` ZIP for your game from the [v1.0.15 release](https://github.com/rubocopter/penumbra_vr_framework/releases/tag/v1.0.15).
+Verify its outer SHA-256 against `SHA256SUMS-Linux-Proton-test2.txt` before
+extracting, then verify the internal checksums below. To upgrade from test1,
+restore with the helper from the original package before installing test2.
+See [release provenance](https://github.com/rubocopter/penumbra_vr_framework/blob/main/docs/releases/1.0.15-linux-test2.md)
+and the [documentation index](https://github.com/rubocopter/penumbra_vr_framework/blob/main/docs/README.md). No specific Proton version or DLL override
 has been validated.
 
 ## Install

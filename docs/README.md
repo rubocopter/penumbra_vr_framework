@@ -1,8 +1,7 @@
 # Documentation index
 
-Updated 2026-11-30. The Windows stable release is **v1.0.15** (2026-10-29).
-The **v1.0.15-linux-test1** prerelease (2026-11-26) is an experimental
-Windows-payload overlay for Proton/Wine. See [release status](CLOSURE_STATUS.md)
+Windows stable is **v1.0.15** (2026-10-29). The same release page also
+lists the experimental **v1.0.15-linux-test2** overlays for Proton/Wine. See [release status](CLOSURE_STATUS.md)
 for current evidence and [maintenance gates](ROADMAP.md) for pending work.
 
 ## Players and testers
@@ -40,7 +39,8 @@ for current evidence and [maintenance gates](ROADMAP.md) for pending work.
 ## Release records and history
 
 - [Stable v1.0.15](releases/1.0.15.md) and [artifact record](releases/1.0.15-validation.json).
-- [Experimental Linux test1](releases/1.0.15-linux-test1.md) and [artifact record](releases/1.0.15-linux-test1-validation.json).
+- [Experimental Linux test2](releases/1.0.15-linux-test2.md) with checksums and provenance.
+- [Historical Linux test1](releases/1.0.15-linux-test1.md) and [artifact record](releases/1.0.15-linux-test1-validation.json).
 - [Changelog](CHANGELOG.md) and [versioned release records](releases/).
 - [Initial installer acceptance](releases/1.0.0-installer-ui-candidate.md) and [pre-release preparation audit](RELEASE_PREPARATION_AUDIT.md) are historical snapshots.
 

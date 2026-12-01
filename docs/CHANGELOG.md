@@ -5,6 +5,12 @@ chronology. Intermediate implementation history remains available in Git.
 Product-specific Overture release history is retained under
 `products/overture/docs/RELEASES.md`.
 
+## 1.0.15-linux-test2 — 2026-12-01 — experimental Proton/Wine
+
+- Added both Linux/Proton ZIPs alongside Windows Setup on the v1.0.15 release page.
+- Restore rejects a non-file settings path before moving the original game tree.
+- The ZIPs reuse the refreshed test1 payload. See the [release record](releases/1.0.15-linux-test2.md) for checksums and verification.
+
 ## 1.0.15-linux-test1 — 2026-11-26 — experimental Proton/Wine
 
 - Separate Overture and shared Black Plague/Requiem manual ZIPs with Python

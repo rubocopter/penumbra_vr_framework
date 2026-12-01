@@ -31,7 +31,7 @@ GPU/driver, SteamVR and relevant settings. Use a separate result for each case:
 
 ## Experimental Linux/Proton acceptance
 
-Use the [refreshed archives](releases/1.0.15-linux-test1-validation.json) and
+Use the [current archive checksums](releases/1.0.15-linux-test2.md#checksums) and
 follow the matching [Overture](OVERTURE_MANUAL_LINUX.md) or
 [shared-root](BLACK_PLAGUE_REQUIEM_MANUAL_LINUX.md) guide. Record distro, kernel,
 GPU/driver, Proton version, prefix, SteamVR version, HMD/controllers, launch

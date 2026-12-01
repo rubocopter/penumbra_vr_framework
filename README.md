@@ -96,7 +96,7 @@ The exact interaction set varies between the three games. See the [controls guid
 
 The installer can also update, verify, repair or remove the Framework. Optional components include Spanish translations, Overture texture improvements and recommended graphics settings.
 
-**Experimental Linux/Proton:** two installer-free ZIPs are available in the [Linux testing prerelease](https://github.com/rubocopter/penumbra_vr_framework/releases/tag/v1.0.15-linux-test1), one for Overture and one shared by Black Plague + Requiem. Follow the [Overture instructions](docs/OVERTURE_MANUAL_LINUX.md) or [Black Plague / Requiem instructions](docs/BLACK_PLAGUE_REQUIEM_MANUAL_LINUX.md). These are Windows x86 builds for Proton/Wine testing. Linux launch, SteamVR integration and headset gameplay have not been verified.
+**Experimental Linux/Proton:** two installer-free `linux-test2` ZIPs are listed alongside Windows Setup in the [v1.0.15 release](https://github.com/rubocopter/penumbra_vr_framework/releases/tag/v1.0.15), one for Overture and one shared by Black Plague + Requiem. Follow the [Overture instructions](docs/OVERTURE_MANUAL_LINUX.md) or [Black Plague / Requiem instructions](docs/BLACK_PLAGUE_REQUIEM_MANUAL_LINUX.md). These are Windows x86 builds for Proton/Wine testing. Linux launch, SteamVR integration and headset gameplay have not been verified.
 
 ## Requirements and compatibility
 
@@ -114,7 +114,7 @@ The current stable and recommended release is **[v1.0.15 — trilogy fixes and e
 
 Penumbra VR Framework is in maintenance. Neural is optional, experimental and disabled by default; see the current [release notes](docs/releases/1.0.15.md) and [validation status](docs/CLOSURE_STATUS.md).
 
-The experimental [Linux test1 prerelease record](docs/releases/1.0.15-linux-test1.md) identifies the refreshed November 26 archives and November 30 host checks. Linux runtime and headset validation remain open. Check [supported builds](docs/SUPPORTED_BUILDS.md) and [maintenance gates](docs/ROADMAP.md) for compatibility and known issues.
+The experimental [Linux test2 release record](docs/releases/1.0.15-linux-test2.md) identifies the current archive checksums and installation checks. Linux runtime and headset validation remain open. Check [supported builds](docs/SUPPORTED_BUILDS.md) and [maintenance gates](docs/ROADMAP.md) for compatibility and known issues.
 
 ## Help and documentation
 

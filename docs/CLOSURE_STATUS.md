@@ -1,6 +1,6 @@
 # Framework release status
 
-Technical state reviewed 2026-11-30. See the [documentation index](README.md)
+Technical state reviewed 2026-12-01. See the [documentation index](README.md)
 for ownership and navigation.
 
 ## Current stable release — v1.0.15
@@ -32,12 +32,19 @@ The maintainer promoted 1.0.15 to the stable/latest release on 2026-10-29 withou
 replacing its tag or verified assets. The original build report and packaged
 manifest retain their build-time `release-candidate` channel as provenance;
 the current repository release channel is `stable`. Release classification
-does not change the scoped validation evidence above. Only optional Neural
-carries the experimental label in the current release description. On 2026-11-30,
+does not change the scoped validation evidence above. Optional Neural and the separate Linux/Proton ZIPs carry the experimental label. On 2026-11-30,
 the four published asset sizes and SHA-256 digests were checked against the
 existing stable artifact record; all matched.
 
-## Experimental Linux/Proton prerelease — v1.0.15-linux-test1
+## Experimental Linux/Proton — v1.0.15-linux-test2
+
+The v1.0.15 release page contains separate manual ZIPs for Overture and the
+shared Black Plague/Requiem install. Both reuse the refreshed test1 payload and
+include the restore check for invalid settings paths. The [current release
+record](releases/1.0.15-linux-test2.md) identifies the archives, source and host
+evidence. Proton/Wine, SteamVR and headset acceptance remain open.
+
+### Historical Linux prerelease — v1.0.15-linux-test1
 
 Published 2026-11-26 and refreshed the same day. The two manual ZIPs and
 checksum file match the public asset digests on 2026-11-30. The [release notes](releases/1.0.15-linux-test1.md)

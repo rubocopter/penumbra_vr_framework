@@ -43,11 +43,11 @@ redistribution update.
 ## Experimental Linux/Proton distribution
 
 The manual overlays use Windows payloads, optional resources and notices. No
-retail game or NVIDIA model bytes are included. The refresh source reference
-and per-archive PE hashes are recorded in the [Linux prerelease record](releases/1.0.15-linux-test1.md).
-The original prerelease tag and refreshed asset source reference differ. The
-stable Windows Source ZIP is pinned to its own clean build commit and must
-retain that provenance; it does not identify every refreshed Linux binary.
+retail game or NVIDIA model bytes are included. The [Linux test2 record](releases/1.0.15-linux-test2.md)
+identifies how the fixed Python helper and updated guides are packaged alongside
+the refreshed test1 payload. The [test1 record](releases/1.0.15-linux-test1.md)
+identifies the binaries. The stable Windows Source ZIP is pinned to its own
+clean build commit and does not identify every Linux ZIP binary.
 
 ## Building the versioned release
 
